@@ -1,0 +1,2 @@
+This fixture file is used by the File Upload spec to verify that the
+UI Testing Playground upload form echoes back the correct file name.
